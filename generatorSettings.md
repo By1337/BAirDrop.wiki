@@ -46,6 +46,8 @@ For `world-NETHER`, there are additional settings. Let's go through them.
 
 `check-lava: 25` - From the very beginning of generating a location in hell, the generator randomly generates a location in X and Z, after that it looks for lava at a height of 25, if it exists, then the generator ignores this location and proceeds to the next
 
+This helps to avoid large lava lakes.
+
 `start-y: 60` - If no lava is found at the location, the generator starts looking for a suitable place for the airdrop, starting at height 60 and 
 gradually decreasing. If it reaches height `end-y: 25`, it ignores that location.
 
@@ -65,18 +67,17 @@ These are simply the coordinates of the blocks that the airdrop will check.
 
 For example, if the airdrop location is 0, 10, 0, the algorithm will work as follows:
 `start-x: -2` starts at -2, 10, 0
-- Then -1, 10, 0
+- -1, 10, 0
 - 0, 10, 0
 - 1, 10, 0
 - 2, 10, 0
 
-After that, it moves
-
-along the Z-axis:
+After that, it moves along the Z-axis:
 
 - -2, 10, -2
 - -1, 10, -2
-- And so on.
+
+And so on.
 
 Once all the blocks are checked along the X and Z axes, it moves up one block according to `start-y: 0` and `end-y: 2`.
 If there are any blocks in this area that are not in the `ignored-blocks` list, it is considered as an uneven surface.
