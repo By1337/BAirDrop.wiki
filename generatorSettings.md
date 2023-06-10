@@ -1,5 +1,3 @@
-Here's the translation of the provided text into English and formatted in Markdown syntax for a GitHub wiki:
-
 `black-List-biome` - a list of biomes where airdrops will not appear. List of all biomes: [Biome API Documentation](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html)
 
 `black-List` - a list of blocks on which airdrops will not appear.
