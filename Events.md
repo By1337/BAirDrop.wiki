@@ -128,3 +128,23 @@ Commands
 * As you can see, some commands require the player to be involved in the event.
 * `[LATER-<time>]` - works only in combination with `[SCHEDULER]` or `[ASYNC]`.
 * `[SCHEDULER]`, `[ASYNC]`, `[LATER-<time>]` - are executed before checking conditions and it doesn't matter where these commands are placed, whether at the end or at the beginning of all commands.
+
+
+Example usage of `[NEAR-PLAYERS=<radius>]`.
+```yaml
+  sound_all:
+    description: '&fdescription'
+    event: 'TIMER'       
+    requirement:       
+      check-1:
+        type: 'STRING_CHECK'
+        input: '{airdrop-is-open} == false' 
+    commands:
+      - '[NEAR-PLAYERS=30] {CALL-sound}'     
+    
+  sound:
+    description: '&fdescription'
+    event: 'NONE'    
+    commands:
+      - '[SOUND] UI_BUTTON_CLICK'
+```
