@@ -38,16 +38,13 @@ settings:
 
 `max-y: 85` - the maximum height at which an airdrop can appear.
 
-`offsets` - the offset of the airdrop. Let's say the generator found a location at 100, 75, 100 with a block at height 75. If you set `y: 1` in 
-
-`offsets`, the airdrop will be placed one block above that location without replacing it. If you set `y: 20`, the airdrop will appear in the air.
+`offsets` - the offset of the airdrop. Let's say the generator found a location at 100, 75, 100 with a block at height 75. If you set `y: 1` in `offsets`, the airdrop will be placed one block above that location without replacing it. If you set `y: 20`, the airdrop will appear in the air.
 
 `world-THE_END` - similar to above.
 
 For `world-NETHER`, there are additional settings. Let's go through them.
 
-`check-lava: 25` - During location generation in the Nether, the generator randomly generates a location based on X and Y. Then it checks if there is 
-lava at height 25. If there is, the generator ignores that location and moves on to the next one. This helps avoid large lava lakes.
+`check-lava: 25` - From the very beginning of generating a location in hell, the generator randomly generates a location in X and Z, after that it looks for lava at a height of 25, if it exists, then the generator ignores this location and proceeds to the next
 
 `start-y: 60` - If no lava is found at the location, the generator starts looking for a suitable place for the airdrop, starting at height 60 and 
 gradually decreasing. If it reaches height `end-y: 25`, it ignores that location.
