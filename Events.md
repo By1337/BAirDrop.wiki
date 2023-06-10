@@ -77,13 +77,13 @@ Using checks in listeners
     commands:
       - '[MESSAGE_ALL] {air-name}&7 will appear in 30 seconds!'
 ```
-The TIMER event is triggered every second, and {time-to-start} is replaced with the time until the start. When there are 30 seconds left until the start, the condition input: '30 == 30' becomes true, and the command [MESSAGE_ALL] is executed, sending a message to everyone on the server.
+The `TIMER` event is triggered every second, and `{time-to-start}` is replaced with the time until the start. When there are 30 seconds left until the start, the condition input: '30 == 30' becomes true, and the command `[MESSAGE_ALL]` is executed, sending a message to everyone on the server.
 
 **Mathematical Calculations**
 
-[math#100 / 10#] will be replaced with the result of dividing 100 by 10.
+`[math#100 / 10#]` will be replaced with the result of dividing 100 by 10.
 
-Syntax: [math#<number> <operator> <number>#]
+Syntax: `[math#<number> <operator> <number>#]`
 
 Note: Only one math block is allowed per line.
 
@@ -126,5 +126,5 @@ Commands
 | `[LATER-<time>]`           | No           | The listener will execute with a delay in ticks.                |
 
 * As you can see, some commands require the player to be involved in the event.
-* [LATER-<time>] - works only in combination with [SCHEDULER] or [ASYNC].
-* [SCHEDULER], [ASYNC], [LATER-<time>] - are executed before checking conditions and it doesn't matter where these commands are placed, whether at the end or at the beginning of all commands.
+* `[LATER-<time>]` - works only in combination with `[SCHEDULER]` or `[ASYNC]`.
+* `[SCHEDULER]`, `[ASYNC]`, `[LATER-<time>]` - are executed before checking conditions and it doesn't matter where these commands are placed, whether at the end or at the beginning of all commands.
