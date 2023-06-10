@@ -91,35 +91,40 @@ Commands
 
 | Command                  | Player        | Description                                   |
 |--------------------------|---------------|------------------------------------------------|
-| `[MESSAGE]`                | Yes           | Send a message to the player                                    |
+| `[MESSAGE]`                | Yes           | Send a message to the player                                   |
 | `[MESSAGE_ALL]`            | No           | Send a message to all players                                   |
-| `[TITLE]`                  | Yes           | Send a title to the player (text in the middle of the screen)   |
+| `[TITLE]`                  | Yes           | Send a title to the player (text in the middle of the screen)  |
 | `[SUB_TITLE]`              | Yes           | Subtitle                                                       |
 | `[TITLE_ALL]`              | No           | Send a title to all players (text in the middle of the screen)  |
-| `[ACTIONBAR]`              | Yes           | Send an actionbar message to the player (text above the hotbar) |
+| `[ACTIONBAR]`              | Yes           | Send an actionbar message to the player (text above the hotbar)|
 | `[ACTIONBAR_ALL]`          | No           | Send an actionbar message to all players                        |
 | `[CONSOLE]`                | No           | Execute a command as the console                                |
-| `[PLAYER]`                 | Yes           | Execute a command as the player                                 |
-| `[SOUND]`                  | Yes           | Play a sound to the player                                      |
+| `[PLAYER]`                 | Yes           | Execute a command as the player                                |
+| `[SOUND]`                  | Yes           | Play a sound to the player                                     |
 | `[SOUND_ALL]`              | No           | Play a sound to all players                                     |
-| `[EFFECT_START-<NAME>-<generate id>]` | No           | Spawn an effect at the airdrop's location          |
-| `[EFFECT_STOP-<id>]`       | No           | Stop the effect                                                |
+| `[EFFECT_START-<NAME>-<generate id>]` | No           | Spawn an effect at the airdrop's location            |
+| `[EFFECT_STOP-<id>]`       | No           | Stop the effect                                                 |
 | `[EFFECT_STOP_ALL]`        | No           | Stop all effects spawned by the airdrop                         |
-| `[SET_MATERIAL_<MATERIAL>]` | No           | Set the material of the airdrop                                 |
+| `[SET_MATERIAL_<MATERIAL>]` | No           | Set the material of the airdrop                                |
 | `[SCHEMATICS_PASTE-<name>]` | No           | Paste a schematic                                              |
-| `[SCHEMATICS_REMOVE]`      | No           | Remove the schematic                                           |
+| `[SCHEMATICS_REMOVE]`      | No           | Remove the schematic                                            |
 | `[SET_TIME_START-<time>]`  | No           | Set the time until start in seconds                             |
 | `[SET_TIME_UNLOCK-<time>]` | No           | Set the time until unlock in seconds                            |
 | `[SET_TIME_END-<time>]`    | No           | Set the time until end in seconds                               |
-| `[SET_REGION]`             | No           | Set the region                                                 |
+| `[SET_REGION]`             | No           | Set the region                                                  |
 | `[SET_HOLO_TIME_TO_START]` | No           | Spawn a hologram where the airdrop appears                      |
-| `[CALL-<listener>]`        | No           | Call a listener                                                |
+| `[CALL-<listener>]`        | No           | Call a listener                                                 |
 | `[NEAR-PLAYERS=<radius>]`  | No           | Iterate over all players within a radius                        |
-| `[RUN_JS=<jsname.js>]`     | No           | Run a script                                                   |
-| `[NEW_BOSSBAR]`            | No           | Create a boss bar                                              |
-| `[BOSSBAR]`                | No           | Modify a boss bar                                              |
-| `[REMOVE_BOSSBAR]`         | No           | Remove a boss bar                                              |
+| `[RUN_JS=<jsname.js>]`     | No           | Run a script                                                    |
+| `[NEW_BOSSBAR]`            | No           | Create a boss bar                                               |
+| `[BOSSBAR]`                | No           | Modify a boss bar                                               |
+| `[REMOVE_BOSSBAR]`         | No           | Remove a boss bar                                               |
 | `[ERROR]`                  | No           | Output an error to the console                                  |
 | `[LOGGER]`                 | No           | Output a log to the console                                     |
+| `[SCHEDULER]`              | No           | The listener will execute in a separate thread.                 |
+| `[ASYNC]`                  | No           | The listener will execute in a separate asynchronous thread.    |
+| `[LATER-<time>]`           | No           | The listener will execute with a delay in ticks.                |
 
 * As you can see, some commands require the player to be involved in the event.
+* [LATER-<time>] - works only in combination with [SCHEDULER] or [ASYNC].
+* [SCHEDULER], [ASYNC], [LATER-<time>] - are executed before checking conditions and it doesn't matter where these commands are placed, whether at the end or at the beginning of all commands.
