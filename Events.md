@@ -102,7 +102,7 @@ Commands
 | `[PLAYER]`                 | Yes           | Execute a command as the player                                |
 | `[SOUND]`                  | Yes           | Play a sound to the player                                     |
 | `[SOUND_ALL]`              | No           | Play a sound to all players                                     |
-| `[EFFECT_START-<NAME>-<generate id>]` | No           | Spawn an effect at the airdrop's location            |
+| `[EFFECT_START-<NAME>-<id>]` | No           | Spawn an effect at the airdrop's location            |
 | `[EFFECT_STOP-<id>]`       | No           | Stop the effect                                                 |
 | `[EFFECT_STOP_ALL]`        | No           | Stop all effects spawned by the airdrop                         |
 | `[SET_MATERIAL_<MATERIAL>]` | No           | Set the material of the airdrop                                |
